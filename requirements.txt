@@ -1,0 +1,12 @@
+
+streamlit
+python-dotenv
+google-genai
+pymupdf
+pandas
+chromadb
+pillow
+numpy
+scikit-learn
+matplotlib
+seaborn
